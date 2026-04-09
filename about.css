@@ -1,0 +1,243 @@
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 12px;
+    margin: 0;
+    padding: 0;
+    background: white;
+    background-size: cover;
+    color: white;
+}
+
+.second-header {
+    background-color: rgba(0, 0, 0, 0.656);
+    padding: 5px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: lighter;
+    font-size:large;
+    text-align: center;
+}
+
+.section-below {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color:transparent;
+    color: rgb(0, 0, 0);
+    padding: 40px 20px;
+    max-width: 100%;
+    margin: 20px;
+}
+.section-text {
+    flex: 1;
+    text-align: left;
+}
+.section-below h1 {
+    font-size: 30px;
+    font-weight: bold;
+}
+.section-below p {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+.section-below .btn {
+    background-color: rgb(170, 0, 0);
+    color: white;
+    padding: 10px 20px;
+    gap: 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+}
+.section-image img {
+    max-width: 1000px;
+    height: 300px;
+    border-radius: 10px;
+}
+@media (max-width: 768px) {
+    .image-row {
+        flex-direction: column;
+        align-items: center;
+    }
+    .image-row img {
+        width: 80%;
+    }
+    .section-below {
+        flex-direction: column;
+        text-align: center;
+    }
+    .section-text, .section-image {
+        flex: none;
+        width: 100%;
+    }
+    .section-image img {
+        width: 80%;
+    }
+}
+
+.second-section-below {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: black;
+    color: white;
+    padding: 40px 20px;
+    max-width: 100%;
+    margin: 20px;
+}
+.second-section-text {
+    flex: 1;
+    text-align: left;
+    padding-left: 50px;;
+}
+.second-section-below h2 {
+    font-size: 24px;
+    font-weight: bold;
+}
+.second-section-below p {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+.second-section-below .btn {
+    background-color: rgb(170, 0, 0);
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+}
+.second-section-image img {
+    max-width: 2500px;
+    height: auto;
+    border-radius: 10px;
+    gap: 20px;
+}
+@media (max-width: 768px) {
+    .image-row {
+        flex-direction: column;
+        align-items: center;
+    }
+    .image-row img {
+        width: 80%;
+    }
+    .second-section-below {
+        flex-direction: column;
+        text-align: center;
+    }
+    .second-section-text, .second-section-image {
+        flex: none;
+        width: 70%;
+    }
+    .second-section-image img {
+        width: 60%;
+    }
+}
+
+.experience-section {
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.7)), url('luxury-bg.jpg') center/cover no-repeat;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+    max-width: 80%;
+    margin: 50px auto;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(255, 255, 255, 0.2);
+}
+
+.experience-section h2 {
+    font-size: 32px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.experience-tagline {
+    font-size: 18px;
+    font-style: italic;
+    margin-bottom: 15px;
+    color: #d4af37; /* Gold Accent */
+}
+
+.experience-details {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: #ccc;
+}
+
+.experience-section .btn {
+    background-color:rgba(134, 130, 130, 0.552); /* Gold Button */
+    color: black;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s ease-in-out;
+    display: inline-block;
+}
+
+.experience-section .btn:hover {
+    background-color: #b8912f;
+    transform: scale(1.05);
+}
+
+
+.new-section {
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    letter-spacing: 4px;
+    font-size: 12px;
+    padding: 50px;
+    background-color: rgba(83, 61, 61, 0.418);
+    color: white;
+    margin-top: 500px;
+}
+
+.subscribe-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.subscribe-form label {
+    align-self: flex-start;
+    margin-left: 40px;
+    font-size: 20px;
+    letter-spacing: 3px;
+}
+
+.subscribe-form input::placeholder {
+    color: rgba(255, 255, 255, 0.5); /* Transparent white */
+    opacity: 1; /* Ensures visibility in some browsers */
+}
+
+.subscribe-form input {
+    background: transparent; /* Keeps input field transparent */
+    border: 1px solid white;
+    color: rgba(255, 255, 255, 0); /* Makes text white when typing */
+    font-size: 14px;
+    text-align: center;
+    padding: 8px;
+    margin: 5px 0 15px;
+}
+
+.subscribe-form input:focus {
+    color: rgba(106, 6, 6, 0); /* Ensures text remains white when typing */
+    outline: none; /* Removes default focus outline */
+}
+
+/* Add spacing between each element */
+.new-section h2, 
+.new-section h3, 
+.subscribe-form label, 
+.subscribe-form input, 
+.new-section p {
+    margin-bottom: 50px; /* Adjust space between lines */
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background: black;
+    font-size: 14px;
+}

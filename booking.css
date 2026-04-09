@@ -1,0 +1,212 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 12px;
+    margin: 0;
+    padding: 0;
+    background: url('bookingbg.png') no-repeat center fixed;
+    background-size: cover;
+    color: white;
+}
+
+/* Section Navigation Bar */
+.section-nav {
+    font-family:'Roboto', sans-serif;
+    font-weight: lighter;
+    font-size: 14px;
+    position: sticky;
+    margin-top: 50px;
+    top: 0;
+    background: #fff;
+    padding: 10px 0;
+    height: 60px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+.section-nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+.section-nav li {
+    display: inline;
+}
+
+.section-nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: lighter;
+    padding: 10px 15px;
+    transition: color 0.3s ease-in-out;
+}
+
+.section-nav a:hover {
+    color: #fdfeff;
+}
+
+/* Smooth Scrolling Effect */
+html {
+    scroll-behavior: smooth;
+}
+
+
+.car-section {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.car-section h3 {
+    font-size: 25px;
+    font-stretch: narrower;
+    font-weight: lighter;
+    color: #222;
+    margin-bottom: 20px;
+}
+
+/* Grid Layout */
+.car-grid {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    flex-wrap: wrap;
+}
+
+/* Car Cards */
+.car {
+    background: #f8f8f8;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    width: 300px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+}
+
+.car:hover {
+    transform: scale(1.05);
+}
+
+/* Car Images */
+.car img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Book Now Button */
+.car button {
+    background: rgb(57, 42, 42);
+    color: rgb(255, 255, 255);
+    border: none;
+    padding: 10px 15px;
+    margin-top: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s ease-in-out;
+}
+
+.car button:hover {
+    background: rgb(149, 1, 1);
+}
+
+.car-image-container {
+    position: relative;
+    display: inline-block;
+    width: 100%; /* Ensure image responsiveness */
+}
+
+.car-image-container img {
+    width: 100%;
+    display: block;
+    border-radius: 10px; /* Optional styling */
+}
+
+.car-text {
+    position:relative;
+    bottom: 10px;  /* Adjust this to move text up/down */
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0, 0, 0, 0); /* Dark background for visibility */
+    color: rgb(0, 0, 0);
+    font-size: 18px;
+    font-weight: lighter;
+    padding: 5px 10px;
+    border-radius: 5px;
+    text-align: center;
+    width: 80%; /* Adjust text width */
+}
+
+.price-tag {
+    text-align: center;
+    font-weight: bold;
+    color: #555;
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+
+.new-section {
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    letter-spacing: 4px;
+    font-size: 12px;
+    padding: 50px;
+    background-color: rgba(83, 61, 61, 0.418);
+    color: white;
+    margin-top: 500px;
+}
+
+.subscribe-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.subscribe-form label {
+    align-self: flex-start;
+    margin-left: 40px;
+    font-size: 20px;
+    letter-spacing: 3px;
+}
+
+.subscribe-form input::placeholder {
+    color: rgba(255, 255, 255, 0.5); /* Transparent white */
+    opacity: 1; /* Ensures visibility in some browsers */
+}
+
+.subscribe-form input {
+    background: transparent; /* Keeps input field transparent */
+    border: 1px solid white;
+    color: rgba(255, 255, 255, 0); /* Makes text white when typing */
+    font-size: 14px;
+    text-align: center;
+    padding: 8px;
+    margin: 5px 0 15px;
+}
+
+.subscribe-form input:focus {
+    color: rgba(106, 6, 6, 0); /* Ensures text remains white when typing */
+    outline: none; /* Removes default focus outline */
+}
+
+/* Add spacing between each element */
+.new-section h2, 
+.new-section h3, 
+.subscribe-form label, 
+.subscribe-form input, 
+.new-section p {
+    margin-bottom: 50px; /* Adjust space between lines */
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background: black;
+    font-size: 14px;
+}

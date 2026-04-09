@@ -1,0 +1,239 @@
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;;
+    margin: 0;
+    font-size: 12px;
+    padding: 0;
+    background: url('homebg.png') no-repeat center fixed;
+    background-size: cover;
+    color: white;
+}
+
+header {
+    background-color: black;
+    padding: 15px;
+    text-align: center;
+}
+
+.upper-header {
+    background-color: black;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   
+}
+
+.car-options {
+    color: white;
+    display: flex;
+    gap: 120px;
+    margin-left: 30px;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.lower-header {
+    background-color: #333;
+    padding: 10px;
+    display: flex;
+    align-items: center; 
+    justify-content: space-between; 
+}
+
+.profile-icon {
+    width: 20px; 
+    height: 20px;
+    margin-left: 50px;
+    font-size: 14px;
+}
+
+.nav-container {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 120px;
+    justify-content: center;
+    letter-spacing: 2px;
+    
+}
+
+nav ul li {
+    margin: 0 18px;
+}
+
+nav ul li a {
+    color: white; 
+    text-decoration: none;
+    padding: 10px 20px;
+    transition: 0.3s ease-in-out;
+}
+
+nav ul li a:hover {
+    
+    background-color: rgba(105, 2, 2); 
+    border-radius: 5px; 
+}
+
+/* Search bar container */
+.search-container {
+    position: absolute;
+    top: 50px; /* Below lower header */
+    right: 20px; /* Align to right */
+    width: 200px;
+}
+
+/* Search box styling */
+.search-box {
+    width: 100%;
+    padding: 5px;
+    border: none;
+    border-radius: 3px;
+    outline: none;
+    background-color: grey;
+    color: white;
+    font-size: 14px;
+}
+
+/* Style the placeholder text */
+.search-box::placeholder {
+    color: white;
+}
+
+/* Dropdown menu styling */
+.search-dropdown {
+    display: none; 
+    position: absolute;
+    width: 100%;
+    background: rgb(105, 2, 2);
+    list-style: none;
+    padding: 0;
+    margin: 5px 0 0;
+    border-radius: 3px;
+    overflow: hidden;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+    z-index: 100; 
+}
+
+/* Dropdown menu items */
+.search-dropdown li {
+    padding: 8px;
+    color: white;
+    cursor: pointer;
+}
+
+/* Hover effect */
+.search-dropdown li:hover {
+    background: darkgray;
+}
+
+/* Show dropdown when active */
+.search-container.active .search-dropdown {
+    display: block;
+}
+
+
+.hero-section {
+    text-align: center;
+    padding: 50px;
+    font-size: 14px;
+    letter-spacing: 5px;
+    margin-top: 150px;
+}
+
+.tagline {
+    font-size: 12px;  /* Adjust the size */
+    font-weight: lighter;  /* Make it less bold */
+    letter-spacing: 8px;  /* Add spacing between letters */
+    color: #ccc;  /* Light grey color */
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-top: 10px;  /* Adjust spacing */
+}
+
+.contact-tab {
+    position: fixed;
+    bottom: 70px;
+    right: 40px;
+    background-color: grey;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+
+.contact-tab:hover {
+    background-color: rgba(255, 0, 0, 0.2); /* Light red background */
+
+}
+
+.new-section {
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    letter-spacing: 4px;
+    font-size: 12px;
+    padding: 50px;
+    background-color: rgba(83, 61, 61, 0.418);
+    color: white;
+    margin-top: 500px;
+}
+
+.subscribe-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.subscribe-form label {
+    align-self: flex-start;
+    margin-left: 40px;
+    font-size: 20px;
+    letter-spacing: 3px;
+}
+
+.subscribe-form input::placeholder {
+    color: rgba(255, 255, 255, 0.5); /* Transparent white */
+    opacity: 1; /* Ensures visibility in some browsers */
+}
+
+.subscribe-form input {
+    background: transparent; /* Keeps input field transparent */
+    border: 1px solid white;
+    color: rgba(255, 255, 255, 0); /* Makes text white when typing */
+    font-size: 14px;
+    text-align: center;
+    padding: 8px;
+    margin: 5px 0 15px;
+}
+
+.subscribe-form input:focus {
+    color: rgba(106, 6, 6, 0); /* Ensures text remains white when typing */
+    outline: none; /* Removes default focus outline */
+}
+
+/* Add spacing between each element */
+.new-section h2, 
+.new-section h3, 
+.subscribe-form label, 
+.subscribe-form input, 
+.new-section p {
+    margin-bottom: 50px; /* Adjust space between lines */
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background: black;
+    font-size: 14px;
+}
+
+
+

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Car Rent</title>
+    <link rel="stylesheet" href="Gox.css">
+</head>
+<body>
+    <header class="upper-header">
+        <div class="car-options">
+            <span>COMPACT EXECUTIVE</span>
+            <span>EXECUTIVE LUXURY</span>
+            <span>LUXURY SALOON</span>
+            <span>ULTRA LUXURY</span>
+            <span>GRAND TOURER</span>
+            <span>LUXURY SUV</span>
+        </div>
+    </header>
+
+    <div class="lower-header">
+        <a href="login.html">
+            <img src="profile.png" class="profile-icon" alt="Profile">
+        </a>
+        <nav class="nav-container">
+            <ul>
+                <li><a href="Gox.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contactt.html">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="search-container">
+        <input type="text" class="search-box" placeholder="Search..." autocomplete="off" id="searchInput" onclick="showDropdown()" oninput="filterOptions()">
+        <ul class="search-dropdown" id="dropdown">
+            <li onclick="navigateTo('services.html')">Services</li>
+            <li onclick="navigateTo('booking.html')">Book Now</li>
+            <li onclick="navigateTo('contactt.html')">Contact</li>
+            <li onclick="navigateTo('login.html')">Login</li>
+            <li onclick="navigateTo('signup.html')">Sign Up</li>
+            <li onclick="navigateTo('about.html')">Company</li>
+        </ul>
+    </div>
+
+    <section class="hero-section">
+        <p class="tagline">DRIVE WITH PRESTIGE. ARRIVE IN STYLE</p>
+    </section>
+
+    <a href="contactt.html" class="contact-tab">CONTACT</a>
+    
+    <section class="new-section">
+        <h2>Explore Our Exclusive Car Collection</h2>
+        <h3>SUBSCRIBE TO OUR NEWSLETTER</h3>
+        <form class="subscribe-form"></form>
+        <label for="email">EMAIL</label><br><br>
+            <input type="text" id="email" placeholder="Enter"> <br><br><br><br>
+
+        <p>We provide top-tier luxury cars with premium services for an unforgettable experience.</p>
+        
+    </section>
+
+    <footer>
+        <p>LUXURY IN EVERY MILE. DRIVE WITH PRESTIGE, ARRIVE IN STYLE</p>
+    </footer>
+
+    <script src="Gox.js"></script>
+</body>
+</html>

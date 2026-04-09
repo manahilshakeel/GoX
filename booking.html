@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Book Now - Luxury Car Rent</title>
+        <link rel="stylesheet" href="Gox.css">
+        <link rel="stylesheet" href="booking.css">
+        <link href="https://fonts.google.com/specimen/Roboto+Flex" rel="stylesheet">
+        
+    </head>
+<body>
+    <header class="upper-header">
+        <div class="car-options">
+            <span>COMPACT EXECUTIVE</span>
+            <span>EXECUTIVE LUXURY</span>
+            <span>LUXURY SALOON</span>
+            <span>ULTRA LUXURY</span>
+            <span>GRAND TOURER</span>
+            <span>LUXURY SUV</span>
+        </div>
+    </header>
+    
+    <div class="lower-header">
+        <a href="login.html">
+            <img src="profile.png" class="profile-icon">
+        </a>
+        <div class="nav-container">
+            <nav>
+                <ul>
+                    <li><a href="Gox.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contactt.html">Contact</a></li>
+                    <li><a href="login.html" class="active">Login</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <nav class="section-nav">
+        <ul>
+            <li><a href="#compact-executive">Compact Executive</a></li>
+            <li><a href="#executive-luxury">Executive Luxury</a></li>
+            <li><a href="#luxury-saloon">Luxury Saloon</a></li>
+            <li><a href="#ultra-luxury">Ultra Luxury</a></li>
+            <li><a href="#grand-tourer">Grand Tourer</a></li>
+            <li><a href="#luxury-suvs">Luxury SUVs</a></li>
+        </ul>
+    </nav>
+    
+
+    <main>
+        <!-- Car Sections -->
+        <section id="compact-executive" class="car-section">
+            <h3>COMPACT EXECUTIVE</h3>
+            <div class="car-grid">
+                <div class="car">
+                    <div class="car-image-container">
+                        <div class="car-text">Audi A5</div>
+                    <img src="cmp-exe-audi-a5.jfif" alt="Luxury Sedan 1">
+                    <p class="price-tag">Rs 200,000 / Day</p>
+                    
+                    </div>
+    
+                    <button onclick="confirmBooking('Audi A5', 'Rs 200,000 / Day')">Book Now</button>
+
+                </div>
+                <div class="car">
+                    <div class="car-image-container">
+                        <div class="car-text">Mercedes Benz C Class</div>
+                    <img src="cmp-exe-benz-c.jfif" alt="Luxury Sedan 2">
+                    <p class="price-tag">Rs 200,000 / Day</p>
+                    </div>
+                    <button onclick="confirmBooking('Mercedes Benz C Class', 'Rs 200,000 / Day')">Book Now</button>
+
+                </div>
+                <div class="car">
+                    <div class="car-image-container">
+                        <div class="car-text">BMW 3 Series</div>
+                        <img src="cmp-exe-bmw-3.jfif" alt="Luxury Sedan 3">
+                        <p class="price-tag">Rs 200,000 / Day</p>
+                    </div>
+                    <button onclick="confirmBooking('BMW 3 Series', 'Rs 200,000 / Day')">Book Now</button>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="executive-luxury" class="car-section">
+            <h3>EXECUTIVE LUXURY</h3>
+            <div class="car-grid">
+                <div class="car">
+                    <div class="car-image-container">
+                        <div class="car-text">Audi A6</div>    
+                    <img src="exe-lux-audi-a6.jfif" alt="Executive SUV 1">
+                    <p class="price-tag">Rs 230,000 / Day</p>
+                
+                    </div>
+                    <button onclick="confirmBooking('Audi A6', 'Rs 230,000 / Day')">Book Now</button>
+
+                </div>
+                <div class="car">
+                    <div class="car-image-container">
+                        <div class="car-text">Lexus LS</div> 
+                    <img src="exe-lux-lexus-ls.jfif" alt="Executive SUV 2">
+                    <p class="price-tag">Rs 230,000 / Day</p>
+                    </div>
+                    <button onclick="confirmBooking('Lexus LS', 'Rs 230,000 / Day')">Book Now</button>
+                </div>
+                <div class="car">
+                    <div class="car-image-container">
+                        <div class="car-text">Porche Panamera</div> 
+                    <img src="exe-lux-porche-panamera.jfif" alt="Executive SUV 3">
+                    <p class="price-tag">Rs 230,000 / Day</p>
+                    </div>
+                    <button onclick="confirmBooking('Porche Panamera', 'Rs 230,000 / Day')">Book Now</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="luxury-saloon" class="car-section">
+            <h3>LUXURY SALOON</h3>
+            <div class="car-grid">
+                <div class="car">
+                    <div class="car-image-container">
+                        <div class="car-text">Range Rover</div> 
+                    <img src="lux-sal-range-r.jfif" alt="Sports Car 1">
+                    <p class="price-tag">Rs 270,000 / Day</p>
+                    </div>
+                    <button onclick="confirmBooking('Range Rover', 'Rs 270,000 / Day')">Book Now</button>
+                </div>
+                <div class="car">
+                    <div class="car-image-container">
+                        <div class="car-text">Volvo</div> 
+                    <img src="lux-sal-volvo.jfif" alt="Sports Car 2">
+                    <p class="price-tag">Rs 270,000 / Day</p>
+                    </div>
+                    <button onclick="confirmBooking('Volvo', 'Rs 270,000 / Day')">Book Now</button>
+                </div>
+                <div class="car">
+                    <div class="car-image-container">
+                        <div class="car-text">Genesis</div> 
+                    <img src="lux-sal-genesis.jfif" alt="Sports Car 3">
+                    <p class="price-tag">Rs 270,000 / Day</p>
+                    </div>
+                    <button onclick="confirmBooking('Genesis', 'Rs 270,000 / Day')">Book Now</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="ultra-luxury" class="car-section">
+            <h3>ULTRA LUXURY</h3>
+            <div class="car-grid">
+                <div class="car">
+                    <div class="car-image-container">
+                        <div class="car-text">Bentley</div> 
+                    <img src="ult-lux-bentley.jfif" alt="Electric Car 1">
+                    <p class="price-tag">Rs 420,000 / Day</p>
+                    </div>
+                    <button onclick="confirmBooking('Bentley', 'Rs 420,000 / Day')">Book Now</button>
+                </div>
+                <div class="car">
+                    <div class="car-image-container">
+                        <div class="car-text">Aston Martin</div> 
+                    <img src="ult-lux-aston.jfif" alt="Electric Car 2">
+                    <p class="price-tag">Rs 440,000 / Day</p>
+                    </div>
+                    <button onclick="confirmBooking('Aston Martin', 'Rs 440,000 / Day')">Book Now</button>
+                </div>
+                <div class="car">
+                    <div class="car-image-container">
+                        <div class="car-text">Rolls Royce Ghost</div> 
+                    <img src="ult-lux-rolls-r-ghost.jfif" alt="Electric Car 3">
+                    <p class="price-tag">Rs 455,000 / Day</p>
+                    </div>
+                    <button onclick="confirmBooking('Rolls Royce Ghost', 'Rs 455,000 / Day')">Book Now</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="grand-tourer" class="car-section">
+            <h3>GRAND TOURER</h3>
+            <div class="car-grid">
+                <div class="car">
+                    <div class="car-image-container">
+                        <div class="car-text">Mesarati Grantarismo</div> 
+                    <img src="grand-to-gran.jfif" alt="Convertible 1">
+                    <p class="price-tag">Rs 460,000 / Day</p>
+                    </div>
+                    <button onclick="confirmBooking('Mesarati Grantarismo', 'Rs 460,000 / Day')">Book Now</button>
+                </div>
+                <div class="car">
+                    <div class="car-image-container">
+                        <div class="car-text">Ferrari</div> 
+                    <img src="grand-to-ferrari.jfif" alt="Convertible 2">
+                    <p class="price-tag">Rs 500,000 / Day</p>
+                    </div>
+                    <button onclick="confirmBooking('Ferrari', 'Rs 500,000 / Day')">Book Now</button>
+                </div>
+                <div class="car">
+                    <div class="car-image-container">
+                        <div class="car-text">Mclaren</div> 
+                    <img src="grand-to-mslaren.jfif" alt="Convertible 3">
+                    <p class="price-tag">Rs 510,000 / Day</p>
+                    </div>
+                    <button onclick="confirmBooking('McLaren', 'Rs 510,000 / Day')">Book Now</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="luxury-suvs" class="car-section">
+            <h3>LUXURY SUVs</h3>
+            <div class="car-grid">
+                <div class="car">
+                    <div class="car-image-container">
+                        <div class="car-text">BMW</div> 
+                    <img src="lux-suvs-bmw.jfif" alt="Convertible 1">
+                    <p class="price-tag">Rs 450,000 / Day</p>
+                    </div>
+                    <button onclick="confirmBooking('BMW', 'Rs 450,000 / Day')">Book Now</button>
+                </div>
+                <div class="car">
+                    <div class="car-image-container">
+                        <div class="car-text">Lexus</div> 
+                    <img src="lux-suvs-lexus.jfif" alt="Convertible 2">
+                    <p class="price-tag">Rs 420,000 / Day</p>
+                    </div>
+                    <button onclick="confirmBooking('Lexus', 'Rs 420,000 / Day')">Book Now</button>
+                </div>
+                <div class="car">
+                    <div class="car-image-container">
+                        <div class="car-text">Genesis</div> 
+                    <img src="luc-suv-genesis.jfif" alt="Convertible 3">
+                    <p class="price-tag">Rs 495,000 / Day</p>
+                    </div>
+                    <button onclick="confirmBooking('Genesis', 'Rs 495,000 / Day')">Book Now</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <section class="new-section">
+        <h2>Explore Our Exclusive Car Collection</h2>
+        <h3>SUBSCRIBE TO OUR NEWSLETTER</h3>
+        <form class="subscribe-form"></form>
+        <label for="email">EMAIL</label><br><br>
+            <input type="text" id="email" placeholder="Enter"> <br><br><br><br>
+
+        <p>We provide top-tier luxury cars with premium services for an unforgettable experience.</p>
+        
+    </section>
+
+    <footer>
+        <p>LUXURY IN EVERY MILE. DRIVE WITH PRESTIGE, ARRIVE IN STYLE</p>
+    </footer>
+
+    <script>
+        function confirmBooking(carName, price) {
+            localStorage.setItem('selectedCar', carName);
+            localStorage.setItem('selectedPrice', price);
+            window.location.href = 'details.html';
+        }
+    </script>
+    
+</body>
+</html>

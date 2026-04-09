@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard - GoX</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+  <!-- Top Header -->
+  <header class="top-header">
+    <h1>GoX Luxury Rentals</h1>
+  </header>
+
+  <!-- Admin Title -->
+  <div class="admin-header">
+    <h2>Admin Dashboard</h2>
+  </div>
+
+
+  <!-- Navigation for Car Categories -->
+  <nav class="category-nav">
+    <button onclick="scrollToCategory('compact')">Compact Executive</button>
+    <button onclick="scrollToCategory('executive')">Executive Luxury</button>
+    <button onclick="scrollToCategory('saloon')">Luxury Saloon</button>
+    <button onclick="scrollToCategory('ultra')">Ultra Luxury</button>
+    <button onclick="scrollToCategory('gt')">Grand Tourer</button>
+    <button onclick="scrollToCategory('suv')">Luxury SUV</button>
+  </nav>
+
+  <!--<ul>
+        <li>BMW 3 Series <button onclick="deleteCar(this)">Delete</button></li>
+        <li>Audi A4 <button onclick="deleteCar(this)">Delete</button></li>
+        <li>Mercedes C-Class <button onclick="deleteCar(this)">Delete</button></li>
+      </ul>-->
+      
+
+  <!-- Car Category Sections -->
+  <div id="inventory">
+    <div id="compact" class="car-section">
+      <h3>Compact Executive</h3>
+        <table class="car-table">
+          <thead>
+            <tr>
+              <th>Car Name</th>
+              <th>Quantity</th>
+              <th>Rented</th>
+              <th>Insurance</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>BMW 3 Series</td>
+              <td>4</td>
+              <td>1</td>
+              <td>✔️</td>
+              <td><button onclick="deleteCar(this)">Delete</button></td>
+            </tr>
+            <tr>
+                <td>Audi A5</td>
+                <td> 4 </td>
+                <td>1</td>
+                <td>✔️</td>
+                <td><button onclick="deleteCar(this)">Delete</button></td>
+            </tr>
+              <tr>
+                <td>Mercedes C-Class</td>
+                <td>4</td>
+                <td>1</td>
+                <td>✔️</td>
+                <td><button onclick="deleteCar(this)">Delete</button></td>
+            </tr>
+            <!-- More rows -->
+          </tbody>
+        </table>
+        <input placeholder="New Car Name" class="car-name">
+        <input placeholder="Qty" class="car-qty" type="number" min="1">
+        <input placeholder="Rented" class="car-rented" type="number" min="0">
+        <select class="car-insurance">
+          <option value="✔️">✔️</option>
+          <option value="❌">❌</option>
+        </select>
+        <button onclick="addCar(this)">Add Car</button>
+      </div>  
+    </div>
+
+
+    <div id="executive" class="car-section">
+      <h3>Executive Luxury</h3>
+      <table class="car-table">
+        <thead>
+          <tr>
+            <th>Car Name</th>
+            <th>Quantity</th>
+            <th>Rented</th>
+            <th>Insurance</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Lexus LX</td>
+            <td>4</td>
+            <td>1</td>
+            <td>✔️</td>
+            <td><button onclick="deleteCar(this)">Delete</button></td>
+          </tr>
+          <tr>
+              <td>Audi A6</td>
+              <td> 4 </td>
+              <td>1</td>
+              <td>✔️</td>
+              <td><button onclick="deleteCar(this)">Delete</button></td>
+          </tr>
+            <tr>
+              <td>Porche Panamera</td>
+              <td>4</td>
+              <td>1</td>
+              <td>✔️</td>
+              <td><button onclick="deleteCar(this)">Delete</button></td>
+          </tr>
+          <!-- More rows -->
+        </tbody>
+      </table>
+      <input placeholder="New Car Name" class="car-name">
+      <input placeholder="Qty" class="car-qty" type="number" min="1">
+      <input placeholder="Rented" class="car-rented" type="number" min="0">
+      <select class="car-insurance">
+        <option value="✔️">✔️</option>
+        <option value="❌">❌</option>
+      </select>
+      <button onclick="addCar(this)">Add Car</button>
+    </div> 
+    </div>
+
+
+    <div id="saloon" class="car-section">
+      <h3>Luxury Saloon</h3>
+      <table class="car-table">
+        <thead>
+          <tr>
+            <th>Car Name</th>
+            <th>Quantity</th>
+            <th>Rented</th>
+            <th>Insurance</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Range Rover</td>
+            <td>4</td>
+            <td>1</td>
+            <td>✔️</td>
+            <td><button onclick="deleteCar(this)">Delete</button></td>
+          </tr>
+          <tr>
+              <td>Volvo</td>
+              <td> 4 </td>
+              <td>1</td>
+              <td>✔️</td>
+              <td><button onclick="deleteCar(this)">Delete</button></td>
+          </tr>
+            <tr>
+              <td>Genesis</td>
+              <td>4</td>
+              <td>1</td>
+              <td>✔️</td>
+              <td><button onclick="deleteCar(this)">Delete</button></td>
+          </tr>
+          <!-- More rows -->
+        </tbody>
+      </table>
+      <input placeholder="New Car Name" class="car-name">
+      <input placeholder="Qty" class="car-qty" type="number" min="1">
+      <input placeholder="Rented" class="car-rented" type="number" min="0">
+      <select class="car-insurance">
+        <option value="✔️">✔️</option>
+        <option value="❌">❌</option>
+      </select>
+      <button onclick="addCar(this)">Add Car</button>
+    </div>  
+    </div>
+
+
+    <div id="ultra" class="car-section">
+      <h3>Ultra Luxury</h3>
+      <table class="car-table">
+        <thead>
+          <tr>
+            <th>Car Name</th>
+            <th>Quantity</th>
+            <th>Rented</th>
+            <th>Insurance</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Rolls Royce Ghost</td>
+            <td>4</td>
+            <td>1</td>
+            <td>✔️</td>
+            <td><button onclick="deleteCar(this)">Delete</button></td>
+          </tr>
+          <tr>
+              <td>Bentley Flying Spur</td>
+              <td> 4 </td>
+              <td>1</td>
+              <td>✔️</td>
+              <td><button onclick="deleteCar(this)">Delete</button></td>
+          </tr>
+            <tr>
+              <td>Aston Martin</td>
+              <td>4</td>
+              <td>1</td>
+              <td>✔️</td>
+              <td><button onclick="deleteCar(this)">Delete</button></td>
+          </tr>
+          <!-- More rows -->
+        </tbody>
+      </table>
+      <input placeholder="New Car Name" class="car-name">
+      <input placeholder="Qty" class="car-qty" type="number" min="1">
+      <input placeholder="Rented" class="car-rented" type="number" min="0">
+      <select class="car-insurance">
+        <option value="✔️">✔️</option>
+        <option value="❌">❌</option>
+      </select>
+      <button onclick="addCar(this)">Add Car</button>
+    </div>
+    </div>
+
+
+    <div id="gt" class="car-section">
+      <h3>Grand Tourer</h3>
+      <table class="car-table">
+        <thead>
+          <tr>
+            <th>Car Name</th>
+            <th>Quantity</th>
+            <th>Rented</th>
+            <th>Insurance</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Mesarati Grantarismo</td>
+            <td>4</td>
+            <td>1</td>
+            <td>✔️</td>
+            <td><button onclick="deleteCar(this)">Delete</button></td>
+          </tr>
+          <tr>
+              <td>Ferrari Roma</td>
+              <td> 4 </td>
+              <td>1</td>
+              <td>✔️</td>
+              <td><button onclick="deleteCar(this)">Delete</button></td>
+          </tr>
+            <tr>
+              <td>McLaren GT</td>
+              <td>4</td>
+              <td>1</td>
+              <td>✔️</td>
+              <td><button onclick="deleteCar(this)">Delete</button></td>
+          </tr>
+          <!-- More rows -->
+        </tbody>
+      </table>
+      <input placeholder="New Car Name" class="car-name">
+      <input placeholder="Qty" class="car-qty" type="number" min="1">
+      <input placeholder="Rented" class="car-rented" type="number" min="0">
+      <select class="car-insurance">
+        <option value="✔️">✔️</option>
+        <option value="❌">❌</option>
+      </select>
+      <button onclick="addCar(this)">Add Car</button>
+    </div>
+    </div>
+
+
+    <div id="suv" class="car-section">
+      <h3>Luxury SUV</h3>
+      <table class="car-table">
+        <thead>
+          <tr>
+            <th>Car Name</th>
+            <th>Quantity</th>
+            <th>Rented</th>
+            <th>Insurance</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Lexus</td>
+            <td>4</td>
+            <td>1</td>
+            <td>✔️</td>
+            <td><button onclick="deleteCar(this)">Delete</button></td>
+          </tr>
+          <tr>
+              <td>BMW X7</td>
+              <td> 4 </td>
+              <td>1</td>
+              <td>✔️</td>
+              <td><button onclick="deleteCar(this)">Delete</button></td>
+          </tr>
+            <tr>
+              <td>Genesis</td>
+              <td>4</td>
+              <td>1</td>
+              <td>✔️</td>
+              <td><button onclick="deleteCar(this)">Delete</button></td>
+          </tr>
+          <!-- More rows -->
+        </tbody>
+      </table>
+      <input placeholder="New Car Name" class="car-name">
+      <input placeholder="Qty" class="car-qty" type="number" min="1">
+      <input placeholder="Rented" class="car-rented" type="number" min="0">
+      <select class="car-insurance">
+        <option value="✔️">✔️</option>
+        <option value="❌">❌</option>
+      </select>
+      <button onclick="addCar(this)">Add Car</button>
+    </div>
+    </div>
+  </div>
+
+  <script>
+    function scrollToCategory(id) {
+      document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+    }
+  
+    function deleteCar(button) {
+      const row = button.closest("tr");
+      row.remove();
+    }
+  
+    function addCar(button) {
+      const section = button.parentElement;
+      const name = section.querySelector(".car-name").value.trim();
+      const qty = section.querySelector(".car-qty").value.trim();
+      const rented = section.querySelector(".car-rented").value.trim();
+      const insurance = section.querySelector(".car-insurance").value;
+  
+      if (name && qty && rented) {
+        const table = section.querySelector("table tbody");
+        const row = document.createElement("tr");
+  
+        row.innerHTML = `
+          <td>${name}</td>
+          <td>${qty}</td>
+          <td>${rented}</td>
+          <td>${insurance}</td>
+          <td><button onclick="deleteCar(this)">Delete</button></td>
+        `;
+        table.appendChild(row);
+  
+        // Clear inputs
+        section.querySelector(".car-name").value = "";
+        section.querySelector(".car-qty").value = "";
+        section.querySelector(".car-rented").value = "";
+      }
+    }
+  </script>
+  
+
+</body>
+</html>

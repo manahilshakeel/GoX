@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SignUp - Luxury Car Rent</title>
+    <link rel="stylesheet" href="Gox.css">
+    <link rel="stylesheet" href="signup.css">
+</head>
+<body>
+    <header class="upper-header">
+        <div class="car-options">
+            <span>COMPACT EXECUTIVE</span>
+            <span>EXECUTIVE LUXURY</span>
+            <span>LUXURY SALOON</span>
+            <span>ULTRA LUXURY</span>
+            <span>GRAND TOURER</span>
+            <span>LUXURY SUV</span>
+        </div>
+    </header>
+    
+    <div class="lower-header">
+        <a href="login.html">
+            <img src="profile.png" class="profile-icon">
+        </a>
+        <div class="nav-container">
+            <nav>
+                <ul>
+                    <li><a href="Gox.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contactt.html">Contact</a></li>
+                    <li><a href="login.html" class="active">Login</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <div class="social-icons">
+        <div class="social-item">
+            <img src="phone.png" alt="Phone">
+            <span>Contact</span>
+        </div>
+        <div class="social-item">
+            <img src="email.png" alt="Email">
+            <span>Email</span>
+        </div>
+        <div class="social-item">
+            <img src="globe.png" alt="Website">
+            <span>Website</span>
+        </div>
+        <div class="social-item">
+            <img src="location.png" alt="Location">
+            <span>Location</span>
+        </div>
+    </div>
+
+    <section class="login-container">
+        <h2 class="login-title">SIGN UP</h2>
+        <form class="login-form" id="signupForm">
+            <label for="email">EMAIL</label>
+            <input type="email" id="email" placeholder="Enter" required>
+
+            <label for="username">USERNAME</label>
+            <input type="text" id="username" placeholder="Enter" required>
+
+            <label for="password">PASSWORD</label>
+            <input type="password" id="password" placeholder="Enter" required>
+
+            <button type="submit" class="login-btn">SIGNUP</button>
+        </form>
+    </section>
+
+    <script>
+        document.getElementById("signupForm").addEventListener("submit", function(e) {
+            e.preventDefault();
+
+            const email = document.getElementById("email").value.trim();
+            const username = document.getElementById("username").value.trim();
+            const password = document.getElementById("password").value.trim();
+
+            if (!email || !username || !password) {
+                alert("Please fill in all fields.");
+                return;
+            }
+
+            const users = JSON.parse(localStorage.getItem("users")) || {};
+
+            if (users[username]) {
+                alert("Username already exists.");
+                return;
+            }
+
+            users[username] = password; // You can also save email if needed.
+            localStorage.setItem("users", JSON.stringify(users));
+
+            alert("Signup successful. Redirecting to Book Now...");
+            window.location.href = "booking.html";
+        });
+    </script>
+</body>
+</html>
